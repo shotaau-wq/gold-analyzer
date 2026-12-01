@@ -1,43 +1,43 @@
 {
   "version": 1,
-  "fetched_at": "2026-11-30T15:51:15.884858+00:00",
+  "fetched_at": "2026-12-01T07:05:40.482440+00:00",
   "source": "Federal Reserve H.15 / FRED",
   "rates": {
     "DGS2": {
       "latest": {
-        "date": "2026-11-25",
-        "value": 4.61
+        "date": "2026-11-27",
+        "value": 4.69
       },
       "previous": {
-        "date": "2026-11-24",
-        "value": 4.63
+        "date": "2026-11-25",
+        "value": 4.61
       }
     },
     "DGS10": {
       "latest": {
-        "date": "2026-11-25",
-        "value": 4.85
+        "date": "2026-11-27",
+        "value": 4.94
       },
       "previous": {
-        "date": "2026-11-24",
-        "value": 4.91
+        "date": "2026-11-25",
+        "value": 4.85
       }
     },
     "DFII10": {
       "latest": {
-        "date": "2026-11-25",
-        "value": 2.73
+        "date": "2026-11-27",
+        "value": 2.79
       },
       "previous": {
-        "date": "2026-11-24",
-        "value": 2.79
+        "date": "2026-11-25",
+        "value": 2.73
       }
     }
   },
   "bundle_version": 4,
-  "bundle_fetched_at": "2026-11-30T15:51:15.884858+00:00",
+  "bundle_fetched_at": "2026-12-01T07:05:40.482440+00:00",
   "rates_error": null,
-  "rates_fetched_at": "2026-11-30T15:51:15.884858+00:00",
+  "rates_fetched_at": "2026-12-01T07:05:40.482440+00:00",
   "calendar": {
     "error": null,
     "events": [
@@ -110,7 +110,7 @@
         "country": "JPY",
         "date": "2026-11-30T23:50:00+00:00",
         "impact": "Low",
-        "forecast": "4.3%",
+        "forecast": "4.2%",
         "previous": "1.6%"
       },
       {
@@ -134,7 +134,7 @@
         "country": "USD",
         "date": "2026-12-01T15:00:00+00:00",
         "impact": "Medium",
-        "forecast": "55.2",
+        "forecast": "55.0",
         "previous": "55.5"
       },
       {
@@ -142,7 +142,7 @@
         "country": "USD",
         "date": "2026-12-01T15:00:00+00:00",
         "impact": "Medium",
-        "forecast": "7.49M",
+        "forecast": "7.44M",
         "previous": "7.52M"
       },
       {
@@ -150,7 +150,7 @@
         "country": "USD",
         "date": "2026-12-01T15:00:00+00:00",
         "impact": "Low",
-        "forecast": "0.8%",
+        "forecast": "0.7%",
         "previous": "-1.9%"
       },
       {
@@ -166,7 +166,7 @@
         "country": "USD",
         "date": "2026-12-01T15:00:00+00:00",
         "impact": "Low",
-        "forecast": "71.1",
+        "forecast": "71.4",
         "previous": "75.2"
       },
       {
@@ -182,7 +182,7 @@
         "country": "USD",
         "date": "2026-12-01T15:15:00+00:00",
         "impact": "Low",
-        "forecast": "15.7M",
+        "forecast": "15.8M",
         "previous": "15.5M"
       },
       {
@@ -206,7 +206,7 @@
         "country": "JPY",
         "date": "2026-12-02T05:00:00+00:00",
         "impact": "Low",
-        "forecast": "34.7",
+        "forecast": "34.6",
         "previous": "35.0"
       },
       {
@@ -246,7 +246,7 @@
         "country": "USD",
         "date": "2026-12-03T13:30:00+00:00",
         "impact": "Low",
-        "forecast": "188K",
+        "forecast": "190K",
         "previous": "189K"
       },
       {
@@ -254,7 +254,7 @@
         "country": "USD",
         "date": "2026-12-03T14:45:00+00:00",
         "impact": "Low",
-        "forecast": "54.7",
+        "forecast": "54.8",
         "previous": "54.7"
       },
       {
@@ -294,7 +294,7 @@
         "country": "USD",
         "date": "2026-12-04T13:30:00+00:00",
         "impact": "High",
-        "forecast": "92K",
+        "forecast": "94K",
         "previous": "165K"
       },
       {
@@ -310,7 +310,7 @@
         "country": "USD",
         "date": "2026-12-04T15:00:00+00:00",
         "impact": "Medium",
-        "forecast": "53.1",
+        "forecast": "53.4",
         "previous": "51.0"
       },
       {
@@ -322,31 +322,31 @@
         "previous": "4.3%"
       }
     ],
-    "fetched_at": "2026-11-30T15:51:15.884858+00:00",
+    "fetched_at": "2026-12-01T07:05:40.482440+00:00",
     "source": "Forex Factory"
   },
   "news": {
-    "fetched_at": "2026-11-30T15:51:15.884858+00:00",
+    "fetched_at": "2026-12-01T07:05:40.482440+00:00",
     "sources": {
       "fed_policy": {
         "error": null,
-        "fetched_at": "2026-11-30T15:51:15.884858+00:00"
+        "fetched_at": "2026-12-01T07:05:40.482440+00:00"
       },
       "fed_speeches": {
         "error": null,
-        "fetched_at": "2026-11-30T15:51:15.884858+00:00"
+        "fetched_at": "2026-12-01T07:05:40.482440+00:00"
       },
       "bls_cpi": {
         "error": null,
-        "fetched_at": "2026-11-30T15:51:15.884858+00:00"
+        "fetched_at": "2026-12-01T07:05:40.482440+00:00"
       },
       "bls_jobs": {
         "error": null,
-        "fetched_at": "2026-11-30T15:51:15.884858+00:00"
+        "fetched_at": "2026-12-01T07:05:40.482440+00:00"
       },
       "bls_ppi": {
         "error": null,
-        "fetched_at": "2026-11-30T15:51:15.884858+00:00"
+        "fetched_at": "2026-12-01T07:05:40.482440+00:00"
       }
     },
     "items": [
