@@ -1,43 +1,43 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-01T07:05:40.482440+00:00",
+  "fetched_at": "2026-12-02T04:45:26.132068+00:00",
   "source": "Federal Reserve H.15 / FRED",
   "rates": {
     "DGS2": {
       "latest": {
-        "date": "2026-11-27",
-        "value": 4.69
+        "date": "2026-11-30",
+        "value": 4.74
       },
       "previous": {
-        "date": "2026-11-25",
-        "value": 4.61
+        "date": "2026-11-27",
+        "value": 4.69
       }
     },
     "DGS10": {
       "latest": {
-        "date": "2026-11-27",
-        "value": 4.94
+        "date": "2026-11-30",
+        "value": 4.93
       },
       "previous": {
-        "date": "2026-11-25",
-        "value": 4.85
+        "date": "2026-11-27",
+        "value": 4.94
       }
     },
     "DFII10": {
       "latest": {
-        "date": "2026-11-27",
-        "value": 2.79
+        "date": "2026-11-30",
+        "value": 2.78
       },
       "previous": {
-        "date": "2026-11-25",
-        "value": 2.73
+        "date": "2026-11-27",
+        "value": 2.79
       }
     }
   },
   "bundle_version": 4,
-  "bundle_fetched_at": "2026-12-01T07:05:40.482440+00:00",
+  "bundle_fetched_at": "2026-12-02T04:45:26.132068+00:00",
   "rates_error": null,
-  "rates_fetched_at": "2026-12-01T07:05:40.482440+00:00",
+  "rates_fetched_at": "2026-12-02T04:45:26.132068+00:00",
   "calendar": {
     "error": null,
     "events": [
@@ -172,7 +172,7 @@
       {
         "title": "RCM/TIPP Economic Optimism",
         "country": "USD",
-        "date": "2026-12-01T15:10:00+00:00",
+        "date": "2026-12-01T15:02:00+00:00",
         "impact": "Low",
         "forecast": "49.3",
         "previous": "48.5"
@@ -222,7 +222,7 @@
         "country": "USD",
         "date": "2026-12-02T15:30:00+00:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "1.0M",
         "previous": "1.1M"
       },
       {
@@ -246,7 +246,7 @@
         "country": "USD",
         "date": "2026-12-03T13:30:00+00:00",
         "impact": "Low",
-        "forecast": "190K",
+        "forecast": "192K",
         "previous": "189K"
       },
       {
@@ -254,7 +254,7 @@
         "country": "USD",
         "date": "2026-12-03T14:45:00+00:00",
         "impact": "Low",
-        "forecast": "54.8",
+        "forecast": "54.7",
         "previous": "54.7"
       },
       {
@@ -278,7 +278,7 @@
         "country": "USD",
         "date": "2026-12-03T15:30:00+00:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-21B",
         "previous": "-24B"
       },
       {
@@ -294,7 +294,7 @@
         "country": "USD",
         "date": "2026-12-04T13:30:00+00:00",
         "impact": "High",
-        "forecast": "94K",
+        "forecast": "92K",
         "previous": "165K"
       },
       {
@@ -322,31 +322,31 @@
         "previous": "4.3%"
       }
     ],
-    "fetched_at": "2026-12-01T07:05:40.482440+00:00",
+    "fetched_at": "2026-12-02T04:45:26.132068+00:00",
     "source": "Forex Factory"
   },
   "news": {
-    "fetched_at": "2026-12-01T07:05:40.482440+00:00",
+    "fetched_at": "2026-12-02T04:45:26.132068+00:00",
     "sources": {
       "fed_policy": {
         "error": null,
-        "fetched_at": "2026-12-01T07:05:40.482440+00:00"
+        "fetched_at": "2026-12-02T04:45:26.132068+00:00"
       },
       "fed_speeches": {
         "error": null,
-        "fetched_at": "2026-12-01T07:05:40.482440+00:00"
+        "fetched_at": "2026-12-02T04:45:26.132068+00:00"
       },
       "bls_cpi": {
         "error": null,
-        "fetched_at": "2026-12-01T07:05:40.482440+00:00"
+        "fetched_at": "2026-12-02T04:45:26.132068+00:00"
       },
       "bls_jobs": {
         "error": null,
-        "fetched_at": "2026-12-01T07:05:40.482440+00:00"
+        "fetched_at": "2026-12-02T04:45:26.132068+00:00"
       },
       "bls_ppi": {
         "error": null,
-        "fetched_at": "2026-12-01T07:05:40.482440+00:00"
+        "fetched_at": "2026-12-02T04:45:26.132068+00:00"
       }
     },
     "items": [
