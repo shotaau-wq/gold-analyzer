@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-04T06:11:36.156759+00:00",
+  "fetched_at": "2026-12-04T15:07:33.812080+00:00",
   "source": "Federal Reserve H.15 / FRED",
   "rates": {
     "DGS2": {
@@ -35,9 +35,9 @@
     }
   },
   "bundle_version": 4,
-  "bundle_fetched_at": "2026-12-04T06:11:36.156759+00:00",
+  "bundle_fetched_at": "2026-12-04T15:07:33.812080+00:00",
   "rates_error": null,
-  "rates_fetched_at": "2026-12-04T06:11:36.156759+00:00",
+  "rates_fetched_at": "2026-12-04T15:07:33.812080+00:00",
   "calendar": {
     "error": null,
     "events": [
@@ -322,34 +322,42 @@
         "previous": "4.3%"
       }
     ],
-    "fetched_at": "2026-12-04T06:11:36.156759+00:00",
+    "fetched_at": "2026-12-04T15:07:33.812080+00:00",
     "source": "Forex Factory"
   },
   "news": {
-    "fetched_at": "2026-12-04T06:11:36.156759+00:00",
+    "fetched_at": "2026-12-04T15:07:33.812080+00:00",
     "sources": {
       "fed_policy": {
         "error": null,
-        "fetched_at": "2026-12-04T06:11:36.156759+00:00"
+        "fetched_at": "2026-12-04T15:07:33.812080+00:00"
       },
       "fed_speeches": {
         "error": null,
-        "fetched_at": "2026-12-04T06:11:36.156759+00:00"
+        "fetched_at": "2026-12-04T15:07:33.812080+00:00"
       },
       "bls_cpi": {
         "error": null,
-        "fetched_at": "2026-12-04T06:11:36.156759+00:00"
+        "fetched_at": "2026-12-04T15:07:33.812080+00:00"
       },
       "bls_jobs": {
         "error": null,
-        "fetched_at": "2026-12-04T06:11:36.156759+00:00"
+        "fetched_at": "2026-12-04T15:07:33.812080+00:00"
       },
       "bls_ppi": {
         "error": null,
-        "fetched_at": "2026-12-04T06:11:36.156759+00:00"
+        "fetched_at": "2026-12-04T15:07:33.812080+00:00"
       }
     },
     "items": [
+      {
+        "title": "Nov. payroll employment (-6,000) essentially unchanged; jobless rate (4.0%) changes little",
+        "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "published_at": "2026-12-04T12:57:35.779000+00:00",
+        "source": "BLS 雇用統計",
+        "summary": "Total nonfarm payroll employment was essentially unchanged in November (-6,000), and the unemployment rate changed little at 4.0 percent. Employment in all major industries showed little or no change over the month.",
+        "feed": "bls_jobs"
+      },
       {
         "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
         "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
