@@ -1,43 +1,43 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-04T15:07:33.812080+00:00",
+  "fetched_at": "2026-12-04T22:38:13.490843+00:00",
   "source": "Federal Reserve H.15 / FRED",
   "rates": {
     "DGS2": {
       "latest": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "value": 4.86
       },
       "previous": {
-        "date": "2026-12-01",
-        "value": 4.84
+        "date": "2026-12-02",
+        "value": 4.86
       }
     },
     "DGS10": {
       "latest": {
-        "date": "2026-12-02",
-        "value": 5.07
+        "date": "2026-12-03",
+        "value": 5.08
       },
       "previous": {
-        "date": "2026-12-01",
-        "value": 5.06
+        "date": "2026-12-02",
+        "value": 5.07
       }
     },
     "DFII10": {
       "latest": {
-        "date": "2026-12-02",
-        "value": 2.91
+        "date": "2026-12-03",
+        "value": 2.95
       },
       "previous": {
-        "date": "2026-12-01",
-        "value": 2.88
+        "date": "2026-12-02",
+        "value": 2.91
       }
     }
   },
   "bundle_version": 4,
-  "bundle_fetched_at": "2026-12-04T15:07:33.812080+00:00",
+  "bundle_fetched_at": "2026-12-04T22:38:13.490843+00:00",
   "rates_error": null,
-  "rates_fetched_at": "2026-12-04T15:07:33.812080+00:00",
+  "rates_fetched_at": "2026-12-04T22:38:13.490843+00:00",
   "calendar": {
     "error": null,
     "events": [
@@ -322,31 +322,31 @@
         "previous": "4.3%"
       }
     ],
-    "fetched_at": "2026-12-04T15:07:33.812080+00:00",
+    "fetched_at": "2026-12-04T22:38:13.490843+00:00",
     "source": "Forex Factory"
   },
   "news": {
-    "fetched_at": "2026-12-04T15:07:33.812080+00:00",
+    "fetched_at": "2026-12-04T22:38:13.490843+00:00",
     "sources": {
       "fed_policy": {
         "error": null,
-        "fetched_at": "2026-12-04T15:07:33.812080+00:00"
+        "fetched_at": "2026-12-04T22:38:13.490843+00:00"
       },
       "fed_speeches": {
         "error": null,
-        "fetched_at": "2026-12-04T15:07:33.812080+00:00"
+        "fetched_at": "2026-12-04T22:38:13.490843+00:00"
       },
       "bls_cpi": {
         "error": null,
-        "fetched_at": "2026-12-04T15:07:33.812080+00:00"
+        "fetched_at": "2026-12-04T22:38:13.490843+00:00"
       },
       "bls_jobs": {
         "error": null,
-        "fetched_at": "2026-12-04T15:07:33.812080+00:00"
+        "fetched_at": "2026-12-04T22:38:13.490843+00:00"
       },
       "bls_ppi": {
         "error": null,
-        "fetched_at": "2026-12-04T15:07:33.812080+00:00"
+        "fetched_at": "2026-12-04T22:38:13.490843+00:00"
       }
     },
     "items": [
