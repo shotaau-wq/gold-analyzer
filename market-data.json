@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-08T05:14:25.963183+00:00",
+  "fetched_at": "2026-12-08T16:56:47.470891+00:00",
   "source": "Federal Reserve H.15 / FRED",
   "rates": {
     "DGS2": {
@@ -35,9 +35,9 @@
     }
   },
   "bundle_version": 4,
-  "bundle_fetched_at": "2026-12-08T05:14:25.963183+00:00",
+  "bundle_fetched_at": "2026-12-08T16:56:47.470891+00:00",
   "rates_error": null,
-  "rates_fetched_at": "2026-12-08T05:14:25.963183+00:00",
+  "rates_fetched_at": "2026-12-08T16:56:47.470891+00:00",
   "calendar": {
     "error": null,
     "events": [
@@ -132,18 +132,18 @@
       {
         "title": "ADP Weekly Employment Change",
         "country": "USD",
-        "date": "2026-12-08T13:15:00+00:00",
+        "date": "2026-12-08T13:14:00+00:00",
         "impact": "Low",
         "forecast": "",
-        "previous": ""
+        "previous": "21.0K"
       },
       {
         "title": "ADP Weekly Employment Change",
         "country": "USD",
-        "date": "2026-12-08T13:16:00+00:00",
+        "date": "2026-12-08T13:15:00+00:00",
         "impact": "Low",
         "forecast": "",
-        "previous": "21.0K"
+        "previous": "16.5K"
       },
       {
         "title": "Revised Nonfarm Productivity q/q",
@@ -168,6 +168,14 @@
         "impact": "Low",
         "forecast": "-119.3B",
         "previous": "-105.0B"
+      },
+      {
+        "title": "Treasury Sec Bessent Speaks",
+        "country": "USD",
+        "date": "2026-12-08T14:30:00+00:00",
+        "impact": "Medium",
+        "forecast": "",
+        "previous": ""
       },
       {
         "title": "10-y Bond Auction",
@@ -370,31 +378,31 @@
         "previous": ""
       }
     ],
-    "fetched_at": "2026-12-08T05:14:25.963183+00:00",
+    "fetched_at": "2026-12-08T16:56:47.470891+00:00",
     "source": "Forex Factory"
   },
   "news": {
-    "fetched_at": "2026-12-08T05:14:25.963183+00:00",
+    "fetched_at": "2026-12-08T16:56:47.470891+00:00",
     "sources": {
       "fed_policy": {
         "error": null,
-        "fetched_at": "2026-12-08T05:14:25.963183+00:00"
+        "fetched_at": "2026-12-08T16:56:47.470891+00:00"
       },
       "fed_speeches": {
         "error": null,
-        "fetched_at": "2026-12-08T05:14:25.963183+00:00"
+        "fetched_at": "2026-12-08T16:56:47.470891+00:00"
       },
       "bls_cpi": {
         "error": null,
-        "fetched_at": "2026-12-08T05:14:25.963183+00:00"
+        "fetched_at": "2026-12-08T16:56:47.470891+00:00"
       },
       "bls_jobs": {
         "error": null,
-        "fetched_at": "2026-12-08T05:14:25.963183+00:00"
+        "fetched_at": "2026-12-08T16:56:47.470891+00:00"
       },
       "bls_ppi": {
         "error": null,
-        "fetched_at": "2026-12-08T05:14:25.963183+00:00"
+        "fetched_at": "2026-12-08T16:56:47.470891+00:00"
       }
     },
     "items": [
