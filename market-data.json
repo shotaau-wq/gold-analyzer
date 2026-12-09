@@ -1,43 +1,43 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-08T16:56:47.470891+00:00",
+  "fetched_at": "2026-12-09T02:48:06.660190+00:00",
   "source": "Federal Reserve H.15 / FRED",
   "rates": {
     "DGS2": {
       "latest": {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "value": 4.79
       },
       "previous": {
-        "date": "2026-12-03",
-        "value": 4.86
+        "date": "2026-12-04",
+        "value": 4.79
       }
     },
     "DGS10": {
       "latest": {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "value": 5.01
       },
       "previous": {
-        "date": "2026-12-03",
-        "value": 5.08
+        "date": "2026-12-04",
+        "value": 5.01
       }
     },
     "DFII10": {
       "latest": {
-        "date": "2026-12-04",
-        "value": 2.9
+        "date": "2026-12-07",
+        "value": 2.89
       },
       "previous": {
-        "date": "2026-12-03",
-        "value": 2.95
+        "date": "2026-12-04",
+        "value": 2.9
       }
     }
   },
   "bundle_version": 4,
-  "bundle_fetched_at": "2026-12-08T16:56:47.470891+00:00",
+  "bundle_fetched_at": "2026-12-09T02:48:06.660190+00:00",
   "rates_error": null,
-  "rates_fetched_at": "2026-12-08T16:56:47.470891+00:00",
+  "rates_fetched_at": "2026-12-09T02:48:06.660190+00:00",
   "calendar": {
     "error": null,
     "events": [
@@ -230,7 +230,7 @@
         "country": "USD",
         "date": "2026-12-09T15:30:00+00:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "1.5M",
         "previous": "3.3M"
       },
       {
@@ -326,7 +326,7 @@
         "country": "USD",
         "date": "2026-12-10T15:30:00+00:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-27B",
         "previous": "-24B"
       },
       {
@@ -378,31 +378,31 @@
         "previous": ""
       }
     ],
-    "fetched_at": "2026-12-08T16:56:47.470891+00:00",
+    "fetched_at": "2026-12-09T02:48:06.660190+00:00",
     "source": "Forex Factory"
   },
   "news": {
-    "fetched_at": "2026-12-08T16:56:47.470891+00:00",
+    "fetched_at": "2026-12-09T02:48:06.660190+00:00",
     "sources": {
       "fed_policy": {
         "error": null,
-        "fetched_at": "2026-12-08T16:56:47.470891+00:00"
+        "fetched_at": "2026-12-09T02:48:06.660190+00:00"
       },
       "fed_speeches": {
         "error": null,
-        "fetched_at": "2026-12-08T16:56:47.470891+00:00"
+        "fetched_at": "2026-12-09T02:48:06.660190+00:00"
       },
       "bls_cpi": {
         "error": null,
-        "fetched_at": "2026-12-08T16:56:47.470891+00:00"
+        "fetched_at": "2026-12-09T02:48:06.660190+00:00"
       },
       "bls_jobs": {
         "error": null,
-        "fetched_at": "2026-12-08T16:56:47.470891+00:00"
+        "fetched_at": "2026-12-09T02:48:06.660190+00:00"
       },
       "bls_ppi": {
         "error": null,
-        "fetched_at": "2026-12-08T16:56:47.470891+00:00"
+        "fetched_at": "2026-12-09T02:48:06.660190+00:00"
       }
     },
     "items": [
