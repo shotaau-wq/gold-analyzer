@@ -1,43 +1,43 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-10T06:59:59.697453+00:00",
+  "fetched_at": "2026-12-11T00:24:58.119132+00:00",
   "source": "Federal Reserve H.15 / FRED",
   "rates": {
     "DGS2": {
       "latest": {
-        "date": "2026-12-08",
-        "value": 4.83
+        "date": "2026-12-09",
+        "value": 4.78
       },
       "previous": {
-        "date": "2026-12-07",
-        "value": 4.79
+        "date": "2026-12-08",
+        "value": 4.83
       }
     },
     "DGS10": {
       "latest": {
-        "date": "2026-12-08",
-        "value": 5.01
+        "date": "2026-12-09",
+        "value": 4.92
       },
       "previous": {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "value": 5.01
       }
     },
     "DFII10": {
       "latest": {
-        "date": "2026-12-08",
-        "value": 2.88
+        "date": "2026-12-09",
+        "value": 2.81
       },
       "previous": {
-        "date": "2026-12-07",
-        "value": 2.89
+        "date": "2026-12-08",
+        "value": 2.88
       }
     }
   },
   "bundle_version": 4,
-  "bundle_fetched_at": "2026-12-10T06:59:59.697453+00:00",
+  "bundle_fetched_at": "2026-12-11T00:24:58.119132+00:00",
   "rates_error": null,
-  "rates_fetched_at": "2026-12-10T06:59:59.697453+00:00",
+  "rates_fetched_at": "2026-12-11T00:24:58.119132+00:00",
   "calendar": {
     "error": null,
     "events": [
@@ -340,7 +340,7 @@
       {
         "title": "Federal Budget Balance",
         "country": "USD",
-        "date": "2026-12-10T19:00:00+00:00",
+        "date": "2026-12-10T18:58:00+00:00",
         "impact": "Low",
         "forecast": "-264.7B",
         "previous": "-404.1B"
@@ -378,34 +378,42 @@
         "previous": ""
       }
     ],
-    "fetched_at": "2026-12-10T06:59:59.697453+00:00",
+    "fetched_at": "2026-12-11T00:24:58.119132+00:00",
     "source": "Forex Factory"
   },
   "news": {
-    "fetched_at": "2026-12-10T06:59:59.697453+00:00",
+    "fetched_at": "2026-12-11T00:24:58.119132+00:00",
     "sources": {
       "fed_policy": {
         "error": null,
-        "fetched_at": "2026-12-10T06:59:59.697453+00:00"
+        "fetched_at": "2026-12-11T00:24:58.119132+00:00"
       },
       "fed_speeches": {
         "error": null,
-        "fetched_at": "2026-12-10T06:59:59.697453+00:00"
+        "fetched_at": "2026-12-11T00:24:58.119132+00:00"
       },
       "bls_cpi": {
         "error": null,
-        "fetched_at": "2026-12-10T06:59:59.697453+00:00"
+        "fetched_at": "2026-12-11T00:24:58.119132+00:00"
       },
       "bls_jobs": {
         "error": null,
-        "fetched_at": "2026-12-10T06:59:59.697453+00:00"
+        "fetched_at": "2026-12-11T00:24:58.119132+00:00"
       },
       "bls_ppi": {
         "error": null,
-        "fetched_at": "2026-12-10T06:59:59.697453+00:00"
+        "fetched_at": "2026-12-11T00:24:58.119132+00:00"
       }
     },
     "items": [
+      {
+        "title": "CPI for all items decreases 0.1% in November; gasoline falls",
+        "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+        "published_at": "2026-12-10T13:00:44.161000+00:00",
+        "source": "BLS CPI",
+        "summary": "In November, the Consumer Price Index for All Urban Consumers fell 0.1 percent, seasonally adjusted (SA), and rose 3.7 percent over the last 12 months, not seasonally adjusted (NSA). The index for all items less food and energy rose 0.2 per",
+        "feed": "bls_cpi"
+      },
       {
         "title": "Federal Reserve issues FOMC statement",
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
