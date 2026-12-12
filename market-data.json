@@ -1,43 +1,43 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-11T16:36:43.475808+00:00",
+  "fetched_at": "2026-12-12T08:51:54.536110+00:00",
   "source": "Federal Reserve H.15 / FRED",
   "rates": {
     "DGS2": {
       "latest": {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "value": 4.78
       },
       "previous": {
-        "date": "2026-12-08",
-        "value": 4.83
+        "date": "2026-12-09",
+        "value": 4.78
       }
     },
     "DGS10": {
       "latest": {
-        "date": "2026-12-09",
-        "value": 4.92
+        "date": "2026-12-10",
+        "value": 4.93
       },
       "previous": {
-        "date": "2026-12-08",
-        "value": 5.01
+        "date": "2026-12-09",
+        "value": 4.92
       }
     },
     "DFII10": {
       "latest": {
-        "date": "2026-12-09",
-        "value": 2.81
+        "date": "2026-12-10",
+        "value": 2.8
       },
       "previous": {
-        "date": "2026-12-08",
-        "value": 2.88
+        "date": "2026-12-09",
+        "value": 2.81
       }
     }
   },
   "bundle_version": 4,
-  "bundle_fetched_at": "2026-12-11T16:36:43.475808+00:00",
+  "bundle_fetched_at": "2026-12-12T08:51:54.536110+00:00",
   "rates_error": null,
-  "rates_fetched_at": "2026-12-11T16:36:43.475808+00:00",
+  "rates_fetched_at": "2026-12-12T08:51:54.536110+00:00",
   "calendar": {
     "error": null,
     "events": [
@@ -378,34 +378,42 @@
         "previous": ""
       }
     ],
-    "fetched_at": "2026-12-11T16:36:43.475808+00:00",
+    "fetched_at": "2026-12-12T08:51:54.536110+00:00",
     "source": "Forex Factory"
   },
   "news": {
-    "fetched_at": "2026-12-11T16:36:43.475808+00:00",
+    "fetched_at": "2026-12-12T08:51:54.536110+00:00",
     "sources": {
       "fed_policy": {
         "error": null,
-        "fetched_at": "2026-12-11T16:36:43.475808+00:00"
+        "fetched_at": "2026-12-12T08:51:54.536110+00:00"
       },
       "fed_speeches": {
         "error": null,
-        "fetched_at": "2026-12-11T16:36:43.475808+00:00"
+        "fetched_at": "2026-12-12T08:51:54.536110+00:00"
       },
       "bls_cpi": {
         "error": null,
-        "fetched_at": "2026-12-11T16:36:43.475808+00:00"
+        "fetched_at": "2026-12-12T08:51:54.536110+00:00"
       },
       "bls_jobs": {
         "error": null,
-        "fetched_at": "2026-12-11T16:36:43.475808+00:00"
+        "fetched_at": "2026-12-12T08:51:54.536110+00:00"
       },
       "bls_ppi": {
         "error": null,
-        "fetched_at": "2026-12-11T16:36:43.475808+00:00"
+        "fetched_at": "2026-12-12T08:51:54.536110+00:00"
       }
     },
     "items": [
+      {
+        "title": "Cook, Continuous Improvement in Financial Stability Analysis",
+        "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+        "published_at": "2026-12-11T19:15:00+00:00",
+        "source": "FRB 講演",
+        "summary": "Speech At the New York Association for Business Economics, New York, New York",
+        "feed": "fed_speeches"
+      },
       {
         "title": "CPI for all items decreases 0.1% in November; gasoline falls",
         "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
@@ -508,14 +516,6 @@
         "published_at": "2026-11-16T17:00:00+00:00",
         "source": "FRB 講演",
         "summary": "Speech At the Productivity and Jobs Task Force Conference, hosted by the Federal Reserve Board and the Federal Reserve Bank of San Francisco, San Francisco, California",
-        "feed": "fed_speeches"
-      },
-      {
-        "title": "Barr, Some Potential Financial Stability Implications of Artificial Intelligence",
-        "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
-        "published_at": "2026-11-16T10:00:00+00:00",
-        "source": "FRB 講演",
-        "summary": "Speech At the Seventh Annual Association for Computing Machinery International Conference on Artificial Intelligence in Finance, Milan, Italy",
         "feed": "fed_speeches"
       },
       {
