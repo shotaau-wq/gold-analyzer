@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-13T14:43:48.558235+00:00",
+  "fetched_at": "2026-12-14T05:46:02.095864+00:00",
   "source": "Federal Reserve H.15 / FRED",
   "rates": {
     "DGS2": {
@@ -35,9 +35,9 @@
     }
   },
   "bundle_version": 4,
-  "bundle_fetched_at": "2026-12-13T14:43:48.558235+00:00",
+  "bundle_fetched_at": "2026-12-14T05:46:02.095864+00:00",
   "rates_error": null,
-  "rates_fetched_at": "2026-12-13T14:43:48.558235+00:00",
+  "rates_fetched_at": "2026-12-14T05:46:02.095864+00:00",
   "calendar": {
     "error": null,
     "events": [
@@ -394,31 +394,31 @@
         "previous": "-0.3%"
       }
     ],
-    "fetched_at": "2026-12-13T14:43:48.558235+00:00",
+    "fetched_at": "2026-12-14T05:46:02.095864+00:00",
     "source": "Forex Factory"
   },
   "news": {
-    "fetched_at": "2026-12-13T14:43:48.558235+00:00",
+    "fetched_at": "2026-12-14T05:46:02.095864+00:00",
     "sources": {
       "fed_policy": {
         "error": null,
-        "fetched_at": "2026-12-13T14:43:48.558235+00:00"
+        "fetched_at": "2026-12-14T05:46:02.095864+00:00"
       },
       "fed_speeches": {
         "error": null,
-        "fetched_at": "2026-12-13T14:43:48.558235+00:00"
+        "fetched_at": "2026-12-14T05:46:02.095864+00:00"
       },
       "bls_cpi": {
         "error": null,
-        "fetched_at": "2026-12-13T14:43:48.558235+00:00"
+        "fetched_at": "2026-12-14T05:46:02.095864+00:00"
       },
       "bls_jobs": {
         "error": null,
-        "fetched_at": "2026-12-13T14:43:48.558235+00:00"
+        "fetched_at": "2026-12-14T05:46:02.095864+00:00"
       },
       "bls_ppi": {
         "error": null,
-        "fetched_at": "2026-12-13T14:43:48.558235+00:00"
+        "fetched_at": "2026-12-14T05:46:02.095864+00:00"
       }
     },
     "items": [
