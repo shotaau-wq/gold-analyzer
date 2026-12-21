@@ -35,8 +35,8 @@
     }
   },
   "bundle_version": 4,
-  "bundle_fetched_at": "2026-12-20T22:36:36.258954+00:00",
-  "rates_error": null,
+  "bundle_fetched_at": "2026-12-21T02:23:21.529412+00:00",
+  "rates_error": "HTTPError",
   "rates_fetched_at": "2026-12-20T22:36:36.258954+00:00",
   "calendar": {
     "error": null,
@@ -218,31 +218,31 @@
         "previous": ""
       }
     ],
-    "fetched_at": "2026-12-20T22:36:36.258954+00:00",
+    "fetched_at": "2026-12-21T02:23:21.529412+00:00",
     "source": "Forex Factory"
   },
   "news": {
-    "fetched_at": "2026-12-20T22:36:36.258954+00:00",
+    "fetched_at": "2026-12-21T02:23:21.529412+00:00",
     "sources": {
       "fed_policy": {
         "error": null,
-        "fetched_at": "2026-12-20T22:36:36.258954+00:00"
+        "fetched_at": "2026-12-21T02:23:21.529412+00:00"
       },
       "fed_speeches": {
         "error": null,
-        "fetched_at": "2026-12-20T22:36:36.258954+00:00"
+        "fetched_at": "2026-12-21T02:23:21.529412+00:00"
       },
       "bls_cpi": {
         "error": null,
-        "fetched_at": "2026-12-20T22:36:36.258954+00:00"
+        "fetched_at": "2026-12-21T02:23:21.529412+00:00"
       },
       "bls_jobs": {
         "error": null,
-        "fetched_at": "2026-12-20T22:36:36.258954+00:00"
+        "fetched_at": "2026-12-21T02:23:21.529412+00:00"
       },
       "bls_ppi": {
         "error": null,
-        "fetched_at": "2026-12-20T22:36:36.258954+00:00"
+        "fetched_at": "2026-12-21T02:23:21.529412+00:00"
       }
     },
     "items": [
