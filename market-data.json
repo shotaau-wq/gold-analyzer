@@ -35,8 +35,8 @@
     }
   },
   "bundle_version": 4,
-  "bundle_fetched_at": "2026-12-21T10:56:22.138832+00:00",
-  "rates_error": null,
+  "bundle_fetched_at": "2026-12-21T20:20:40.541427+00:00",
+  "rates_error": "HTTPError",
   "rates_fetched_at": "2026-12-21T10:56:22.138832+00:00",
   "calendar": {
     "error": null,
@@ -226,31 +226,31 @@
         "previous": ""
       }
     ],
-    "fetched_at": "2026-12-21T10:56:22.138832+00:00",
+    "fetched_at": "2026-12-21T20:20:40.541427+00:00",
     "source": "Forex Factory"
   },
   "news": {
-    "fetched_at": "2026-12-21T10:56:22.138832+00:00",
+    "fetched_at": "2026-12-21T20:20:40.541427+00:00",
     "sources": {
       "fed_policy": {
         "error": null,
-        "fetched_at": "2026-12-21T10:56:22.138832+00:00"
+        "fetched_at": "2026-12-21T20:20:40.541427+00:00"
       },
       "fed_speeches": {
         "error": null,
-        "fetched_at": "2026-12-21T10:56:22.138832+00:00"
+        "fetched_at": "2026-12-21T20:20:40.541427+00:00"
       },
       "bls_cpi": {
         "error": null,
-        "fetched_at": "2026-12-21T10:56:22.138832+00:00"
+        "fetched_at": "2026-12-21T20:20:40.541427+00:00"
       },
       "bls_jobs": {
         "error": null,
-        "fetched_at": "2026-12-21T10:56:22.138832+00:00"
+        "fetched_at": "2026-12-21T20:20:40.541427+00:00"
       },
       "bls_ppi": {
         "error": null,
-        "fetched_at": "2026-12-21T10:56:22.138832+00:00"
+        "fetched_at": "2026-12-21T20:20:40.541427+00:00"
       }
     },
     "items": [
@@ -397,14 +397,6 @@
         "source": "BLS CPI",
         "summary": "In October, the Consumer Price Index for All Urban Consumers rose 0.4 percent, seasonally adjusted (SA). The index for all items less food and energy rose 0.3 percent in October (SA).",
         "feed": "bls_cpi"
-      },
-      {
-        "title": "Payroll employment rises by 165,000 in October; unemployment rate changes little at 4.1%",
-        "url": "https://www.bls.gov/news.release/archives/empsit_11062026.htm",
-        "published_at": "2026-11-06T12:50:31.965000+00:00",
-        "source": "BLS 雇用統計",
-        "summary": "Total nonfarm payroll employment rose by 165,000 in October, and the unemployment rate changed little at 4.1 percent. Employment increased in professional and business services, in health care, and in transportation and warehousing.",
-        "feed": "bls_jobs"
       }
     ]
   }
