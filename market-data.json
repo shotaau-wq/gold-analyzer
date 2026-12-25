@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-25T06:34:33.384593+00:00",
+  "fetched_at": "2026-12-25T14:56:39.284646+00:00",
   "source": "Federal Reserve H.15 / FRED",
   "rates": {
     "DGS2": {
@@ -35,9 +35,9 @@
     }
   },
   "bundle_version": 4,
-  "bundle_fetched_at": "2026-12-25T06:34:33.384593+00:00",
+  "bundle_fetched_at": "2026-12-25T14:56:39.284646+00:00",
   "rates_error": null,
-  "rates_fetched_at": "2026-12-25T06:34:33.384593+00:00",
+  "rates_fetched_at": "2026-12-25T14:56:39.284646+00:00",
   "calendar": {
     "error": null,
     "events": [
@@ -226,31 +226,31 @@
         "previous": ""
       }
     ],
-    "fetched_at": "2026-12-25T06:34:33.384593+00:00",
+    "fetched_at": "2026-12-25T14:56:39.284646+00:00",
     "source": "Forex Factory"
   },
   "news": {
-    "fetched_at": "2026-12-25T06:34:33.384593+00:00",
+    "fetched_at": "2026-12-25T14:56:39.284646+00:00",
     "sources": {
       "fed_policy": {
         "error": null,
-        "fetched_at": "2026-12-25T06:34:33.384593+00:00"
+        "fetched_at": "2026-12-25T14:56:39.284646+00:00"
       },
       "fed_speeches": {
         "error": null,
-        "fetched_at": "2026-12-25T06:34:33.384593+00:00"
+        "fetched_at": "2026-12-25T14:56:39.284646+00:00"
       },
       "bls_cpi": {
         "error": null,
-        "fetched_at": "2026-12-25T06:34:33.384593+00:00"
+        "fetched_at": "2026-12-25T14:56:39.284646+00:00"
       },
       "bls_jobs": {
         "error": null,
-        "fetched_at": "2026-12-25T06:34:33.384593+00:00"
+        "fetched_at": "2026-12-25T14:56:39.284646+00:00"
       },
       "bls_ppi": {
         "error": null,
-        "fetched_at": "2026-12-25T06:34:33.384593+00:00"
+        "fetched_at": "2026-12-25T14:56:39.284646+00:00"
       }
     },
     "items": [
@@ -389,14 +389,6 @@
         "source": "FRB 金融政策",
         "summary": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
         "feed": "fed_policy"
-      },
-      {
-        "title": "CPI for all items increases 0.4% in October; shelter rises",
-        "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
-        "published_at": "2026-11-10T12:55:47.272000+00:00",
-        "source": "BLS CPI",
-        "summary": "In October, the Consumer Price Index for All Urban Consumers rose 0.4 percent, seasonally adjusted (SA). The index for all items less food and energy rose 0.3 percent in October (SA).",
-        "feed": "bls_cpi"
       }
     ]
   }
